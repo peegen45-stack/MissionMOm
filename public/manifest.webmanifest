@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "MISSION MOM — แม่ท้องสุขใจ ด้วยภูมิปัญญาไทย",
+  "short_name": "MISSION MOM",
+  "description": "เว็บแอปพลิเคชันผู้ช่วยส่วนตัวดูแลหญิงตั้งครรภ์ ด้วยศาสตร์การแพทย์แผนไทยประยุกต์ การติดตามฝากครรภ์ และการเตรียมพร้อมก่อนคลอด",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F7F8F2",
+  "theme_color": "#F6F4EF",
+  "lang": "th",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png?v=2",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png?v=2",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png?v=2",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

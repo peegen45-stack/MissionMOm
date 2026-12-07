@@ -1,0 +1,6 @@
+{
+  "name": "Thai Mom Care — แม่ท้องสุขใจ ด้วยภูมิปัญญาไทย",
+  "description": "เว็บแอปพลิเคชันดูแลสุขภาพหญิงตั้งครรภ์ ด้วยศาสตร์การแพทย์แผนไทยประยุกต์ ควบคู่การติดตามการฝากครรภ์และการเตรียมพร้อมคลอด",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
